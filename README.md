@@ -13,21 +13,6 @@
 
 ---
 
-## Live Demo - Deployed on Google Cloud Platform
-
-The service is fully deployed and publicly accessible on **Google Cloud Platform (GCP)**.
-
-| Interface          | Address                          |
-|--------------------|----------------------------------|
-| Web UI & REST API  | http://34.39.126.25:3000/        |
-| gRPC API           | `34.39.126.25:50051`             |
-| Health check       | http://34.39.126.25:3000/health  |
-| Prometheus metrics | http://34.39.126.25:3000/metrics |
-
-> **Authentication:** All API endpoints are protected by an API Key. Include the header `x-api-key: noti123321noti` in every request. Requests without a valid key will be rejected with `401 Unauthorized`.
-
----
-
 ## Features
 
 ### Core Requirements
